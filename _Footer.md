@@ -4,7 +4,7 @@ public static void main(String[] args) throws IOException {
         BufferedReader bufferedReader = new BufferedReader(read);
         String line = null;
         while ((line = bufferedReader.readLine()) != null) {
-         findStringInFile("/Users/a58/Desktop/access-2022-10-12.log",line);
+         findStringInFile("/Users/a5/Desktop/access-2022-10-12.log",line);
         }
     }
 
@@ -14,7 +14,7 @@ public static void main(String[] args) throws IOException {
         FileWriter fw = null;
 
         //如果文件存在，则追加内容；如果文件不存在，则创建文件
-        File f=new File("/Users/a58/Desktop/access-2022-10-10-return.txt");
+        File f=new File("/Users/a5/Desktop/access-2022-10-10-return.txt");
         fw = new FileWriter(f, true);
 
         BufferedReader bufferedReader = new BufferedReader(read);
